@@ -69,23 +69,23 @@ Or simply prompt **Claude Code / Codex / Cursor**:
 
 ---
 
-## Lite (Free) vs. Full Commercial Studio Packs
+## Lite (Free) vs. Full Studio ($19 Launch Price)
 
-Need photorealistic 3D cutaways, bright low-poly toy explainers, CC0 foley/PBR auto-fetchers, and full commercial client rights? Upgrade to **CodeMotion Studio** on Gumroad:
+Need photorealistic 3D cutaways, bright low-poly toy explainers, 16:9 PS2/GTA cutscenes, CC0 foley/PBR auto-fetchers, and full commercial client rights? Watch 11 live local renders at **[codemotion-site-indol.vercel.app](https://codemotion-site-indol.vercel.app)** or grab the complete **Full Studio**:
 
-| Feature | **Lite (Free — This Repo)** | **Core Pack ($29)** | **Operator Studio ($49)** |
-|---|:---:|:---:|:---:|
-| **`motion-ui`** (WebGL2 Editorial Cinema 3D + 12-subframe blur + `--alpha`) | Included | Included | Included |
-| **`zack-mech3d`** (Photorealistic 3D Mechanical & Science Cutaways + 8K Earth/HDRI PBR example) | — | Included | Included |
-| **`desmontando-3d`** (Bright Toy Low-Poly 3D Explainers + Articulated Mascot + Air Fryer full example) | — | Included | Included |
-| **`lowpoly-story`** (PS2/GTA-style 16:9 3D Cutscene Studio + Multi-Voice Audio Mixer + Auto-Foley) | — | — | Included |
-| **Commercial Sales Reel & 3D Showcase Presets** (`motion-ui/sales-reel` + `showcase`) | — | — | Included |
-| **Auto CC0 Asset & Foley Fetchers** (`fetch-assets.mjs` Poly Haven PBR/HDRI + `fetch-sfx.mjs` Openverse CC0) | — | Included | Included |
-| **`doctor.mjs` + `new-short.mjs` + `$0` Edge-TTS Voice Pipeline** | Included | Included | Included |
-| **License** | MIT | Commercial Creator & Client License | Commercial Studio & Agency License |
+| Feature | **Lite (Free — This Repo)** | **Full Studio ($19 Launch · ~~$49~~)** |
+|---|:---:|:---:|
+| **`motion-ui`** (WebGL2 Editorial Cinema 3D + 12-subframe blur + `--alpha`) | Included | Included |
+| **`zack-mech3d`** (Photorealistic 3D Mechanical & Science Cutaways + 8K Earth/HDRI PBR example) | — | Included |
+| **`desmontando-3d`** (Bright Toy Low-Poly 3D Explainers + Articulated Mascot + Air Fryer full example) | — | Included |
+| **`lowpoly-story`** (PS2/GTA-style 16:9 3D Cutscene Studio + Multi-Voice Audio Mixer + Auto-Foley) | — | Included |
+| **Commercial Sales Reel & 3D Showcase Presets** (`motion-ui/sales-reel` + `showcase`) | — | Included |
+| **Auto CC0 Asset & Foley Fetchers** (`fetch-assets.mjs` Poly Haven PBR/HDRI + `fetch-sfx.mjs` Openverse CC0) | — | Included |
+| **`doctor.mjs` + `new-short.mjs` + `$0` Edge-TTS Voice Pipeline** | Included | Included |
+| **License** | MIT | Full Commercial & Client License |
 
-### Get the Full Pack:
-👉 **[Download CodeMotion Core ($29) or Operator Studio ($49) on Gumroad]([YOUR_GUMROAD_LINK])**
+### Watch Live Renders & Get Full Studio ($19 Launch Price):
+👉 **[Live Showcase & Full Studio ($19 — reg. $49)](https://codemotion-site-indol.vercel.app)**
 
 ---
 
@@ -103,4 +103,4 @@ See [QUICKSTART.md](./QUICKSTART.md) and [TROUBLESHOOTING.md](./TROUBLESHOOTING.
 ## License
 
 CodeMotion Engine Lite is open-sourced under the [MIT License](./LICENSE).  
-Commercial multi-style studio packs (`zack-mech3d`, `desmontando-3d`, `lowpoly-story`, and showcase/sales-reel presets) are available under a commercial license at **[YOUR_GUMROAD_LINK]**.
+Commercial multi-style studio pack (`zack-mech3d`, `desmontando-3d`, `lowpoly-story`, and showcase/sales-reel presets) is available under a commercial license at **[codemotion-site-indol.vercel.app](https://codemotion-site-indol.vercel.app)**.
