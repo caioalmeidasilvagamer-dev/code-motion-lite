@@ -1,0 +1,166 @@
+/* Motion UI v3 design tokens — Dual Presets:
+   1. Dark-Mode Tech (default): #08090A charcoal + neon lime/orange/red/blue + dark glass
+   2. Light-Studio Editorial ([data-preset="light-studio-editorial"]):
+      Crisp studio off-white (#F4F4F5) + rich glossy crimson (#DC2626 -> #991B1B) + deep charcoal ink (#111827) */
+
+:root {
+  /* Dark-Mode Tech (default) */
+  --mui-bg: #08090A;
+  --mui-bg-2: #0B0D0C;
+  --mui-grid: rgba(255,255,255,.030);
+  --mui-grid-size: 48px;
+  --mui-vignette: radial-gradient(120% 85% at 50% 42%, transparent 40%, rgba(0,0,0,.34) 78%, rgba(0,0,0,.72) 100%);
+
+  /* type */
+  --mui-font: 'Inter', 'Space Grotesk', Montserrat, system-ui, sans-serif;
+  --mui-font-display: 'InterDisplay', 'Inter', system-ui, sans-serif;
+  --mui-tracking: -.045em;
+  --mui-white: #FFFFFF;
+  --mui-ink: #FFFFFF;
+  --mui-ink-2: #B6BCB5;
+  --mui-ink-3: #6E756E;
+
+  /* glass */
+  --mui-card-bg: linear-gradient(180deg, rgba(26,29,27,.92), rgba(16,18,17,.90));
+  --mui-card-border: rgba(255,255,255,.09);
+  --mui-card-radius: 28px;
+  --mui-card-shadow: 0 40px 90px rgba(0,0,0,.62), 0 2px 0 rgba(255,255,255,.04) inset, 0 -1px 0 rgba(0,0,0,.5) inset;
+
+  /* accent (default neon lime; applyAccent() overwrites these at runtime) */
+  --accent: #B8FF00;
+  --accent-end: #7FB300;
+  --accent-rgb: 184,255,0;
+  --accent-dim: #7FB300;
+  --accent-deep: #203000;
+  --accent-glow: rgba(184,255,0,.34);
+  --accent-faint: rgba(184,255,0,.12);
+}
+
+/* Dark-Mode Tech accent presets */
+[data-accent="lime"]    { --accent:#B8FF00; --accent-end:#7FB300; --accent-rgb:184,255,0;  --accent-dim:#7FB300; --accent-deep:#203000; --accent-glow:rgba(184,255,0,.34); --accent-faint:rgba(184,255,0,.12); }
+[data-accent="orange"]  { --accent:#FF5500; --accent-end:#C24100; --accent-rgb:255,85,0;   --accent-dim:#C24100; --accent-deep:#301400; --accent-glow:rgba(255,85,0,.34);  --accent-faint:rgba(255,85,0,.12); }
+[data-accent="red"]     { --accent:#EF4444; --accent-end:#B91C1C; --accent-rgb:239,68,68;  --accent-dim:#B91C1C; --accent-deep:#2A0E0E; --accent-glow:rgba(239,68,68,.34); --accent-faint:rgba(239,68,68,.12); }
+[data-accent="crimson"] { --accent:#DC2626; --accent-end:#991B1B; --accent-rgb:220,38,38;  --accent-dim:#991B1B; --accent-deep:#450A0A; --accent-glow:rgba(220,38,38,.28); --accent-faint:rgba(220,38,38,.12); }
+[data-accent="blue"]    { --accent:#38BDF8; --accent-end:#0284C7; --accent-rgb:56,189,248; --accent-dim:#0284C7; --accent-deep:#0A2430; --accent-glow:rgba(56,189,248,.34); --accent-faint:rgba(56,189,248,.12); }
+
+/* Motion UI v3 Preset: LIGHT-STUDIO EDITORIAL */
+[data-preset="light-studio-editorial"] {
+  --mui-bg: #F4F4F5;
+  --mui-bg-2: #FFFFFF;
+  --mui-grid: rgba(17, 24, 39, .048);
+  --mui-grid-size: 54px;
+  --mui-vignette: radial-gradient(120% 85% at 50% 42%, transparent 45%, rgba(17,24,39,.05) 80%, rgba(17,24,39,.12) 100%);
+  --mui-ink: #111827;
+  --mui-ink-2: #4B5563;
+  --mui-ink-3: #9CA3AF;
+  --mui-card-bg: linear-gradient(180deg, #FFFFFF, #FAFAFA);
+  --mui-card-border: #DC2626;
+  --mui-card-radius: 32px;
+  --mui-card-shadow: 0 32px 72px rgba(17,24,39,.16), 0 2px 0 rgba(255,255,255,.9) inset;
+  --accent: #DC2626;
+  --accent-end: #991B1B;
+  --accent-rgb: 220,38,38;
+  --accent-dim: #991B1B;
+  --accent-deep: #450A0A;
+  --accent-glow: rgba(220,38,38,.24);
+  --accent-faint: rgba(220,38,38,.10);
+}
+
+.mui-stage {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background: var(--mui-bg); color: var(--mui-ink);
+  font-family: var(--mui-font); letter-spacing: var(--mui-tracking);
+}
+.mui-stage.alpha-mode, .mui-stage.alpha-mode .mui-bg { background: transparent !important; background-image: none !important; }
+
+.mui-bg {
+  position: absolute; inset: 0; background-color: var(--mui-bg);
+  background-image:
+    repeating-linear-gradient(90deg, var(--mui-grid) 0 1px, transparent 1px var(--mui-grid-size)),
+    repeating-linear-gradient(0deg,  var(--mui-grid) 0 1px, transparent 1px var(--mui-grid-size));
+  background-position: center center;
+}
+.mui-spot {
+  position: absolute; inset: 0;
+  background: radial-gradient(110% 64% at 50% -6%, rgba(var(--accent-rgb), .14), rgba(var(--accent-rgb), .045) 42%, transparent 68%);
+  mix-blend-mode: screen; will-change: transform;
+}
+[data-preset="light-studio-editorial"] .mui-spot {
+  background: radial-gradient(95% 58% at 50% 8%, rgba(255,255,255,.92), rgba(244,244,245,0) 68%);
+  mix-blend-mode: normal;
+}
+.mui-vignette { position: absolute; inset: 0; background: var(--mui-vignette); }
+.mui-scan {
+  position: absolute; inset: 0; opacity: .16; pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 4px);
+  mix-blend-mode: overlay;
+}
+[data-preset="light-studio-editorial"] .mui-scan { opacity: 0; }
+
+/* Mixed Editorial Typography helpers */
+.mui-editorial-lead {
+  font-family: var(--mui-font); font-style: italic; font-weight: 300;
+  letter-spacing: -.015em; color: var(--mui-ink-2); line-height: 1.15;
+}
+.mui-editorial-glossy {
+  font-family: var(--mui-font-display); font-weight: 900; letter-spacing: -.055em; line-height: .92;
+  background: linear-gradient(180deg, #F87171 0%, #EF4444 18%, #DC2626 52%, #991B1B 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 14px 26px rgba(153,27,27,.26));
+}
+
+.mui-card {
+  position: relative; box-sizing: border-box; border-radius: var(--mui-card-radius);
+  border: 1px solid var(--mui-card-border); background: var(--mui-card-bg);
+  box-shadow: var(--mui-card-shadow);
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  transform: perspective(1200px) rotateX(1.2deg) rotateY(-1.6deg);
+  overflow: hidden;
+}
+[data-preset="light-studio-editorial"] .mui-card {
+  border-width: 3px; backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+.mui-card::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.18), transparent);
+}
+.mui-kicker {
+  display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--mui-ink-2);
+}
+.mui-kicker::before {
+  content: ''; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 12px var(--accent-glow);
+}
+.mui-headline {
+  font-size: 112px; font-weight: 900; line-height: .96; letter-spacing: var(--mui-tracking);
+  color: var(--mui-ink); text-shadow: 0 6px 40px rgba(0,0,0,.55); text-wrap: balance;
+}
+[data-preset="light-studio-editorial"] .mui-headline { text-shadow: 0 12px 30px rgba(17,24,39,.12); }
+.mui-headline em, .mui-headline .hi { font-style: normal; color: var(--accent); text-shadow: 0 0 34px var(--accent-glow); }
+.mui-pill {
+  display: inline-flex; align-items: center; gap: 10px; padding: 10px 26px; border-radius: 999px;
+  font-size: 28px; font-weight: 900; letter-spacing: .02em; text-transform: uppercase;
+  color: var(--accent); background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.10);
+}
+.mui-pill.solid { color: #0A0C0B; background: var(--accent); border-color: transparent; box-shadow: 0 0 30px rgba(var(--accent-rgb),.22); }
+[data-preset="light-studio-editorial"] .mui-pill.solid {
+  color: #FFFFFF; background: linear-gradient(180deg, #DC2626, #991B1B);
+  box-shadow: 0 14px 32px rgba(220,38,38,.28);
+}
+
+/* karaoke caption: the whole line, one accent word */
+.mui-caption {
+  position: absolute; left: 50%; bottom: 250px; width: 960px; transform: translateX(-50%);
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0 .26em;
+  font-family: var(--mui-font); font-size: 58px; font-weight: 900; line-height: 1.08;
+  letter-spacing: -.035em; text-align: center; pointer-events: none;
+}
+.mui-caption .cw { display: inline-block; color: rgba(255,255,255,.30); text-shadow: 0 2px 16px rgba(0,0,0,.92); }
+.mui-caption .cw.past { color: rgba(255,255,255,.74); }
+.mui-caption .cw.on   { color: var(--accent); text-shadow: 0 0 22px var(--accent-glow), 0 2px 18px rgba(0,0,0,.9); transform: translateY(-3px) scale(1.045); }
+[data-preset="light-studio-editorial"] .mui-caption .cw { color: rgba(17,24,39,.34); text-shadow: none; }
+[data-preset="light-studio-editorial"] .mui-caption .cw.past { color: #111827; }
+[data-preset="light-studio-editorial"] .mui-caption .cw.on { color: #DC2626; text-shadow: 0 8px 20px rgba(220,38,38,.22); }
+
+/* safe zones: content 180..1400, captions 1490..1660, watermark y 112 */

@@ -1,0 +1,34 @@
+{
+  "title": "The Rule of 72",
+  "style": "motion-ui",
+  "accent": "lime",
+  "lang": "en",
+  "tts": "edge",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+12%",
+  "pitch": "+3Hz",
+  "fallback_voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.45,
+  "outro": 1.0,
+  "gap": 0.30,
+  "music": "pulse",
+  "captions": true,
+  "sources": [
+    "Rule of 72: years to double ≈ 72 / annual return in percent. At 8% → 9 years, at 12% → 6 years. Exact doubling time = ln(2) / ln(1 + r); at 2% that is 35.0 years. Standard finance approximation (Investopedia, 'The Rule of 72').",
+    "U.S. SEC, 'How Fees and Expenses Affect Your Investment Portfolio' (Investor Bulletin): a 1% annual fee can materially reduce long-run returns; the script only says it eats a large slice, not a specific number."
+  ],
+  "lines": [
+    { "text": "Want to double your money? There's a two-digit rule that does it." },
+    { "text": "Take seventy-two, and divide it by your annual return." },
+    { "text": "At eight percent, your money doubles in nine years." },
+    { "text": "At twelve percent, it happens in six." },
+    { "text": "That's the Rule of Seventy-Two. And it works in reverse." },
+    { "text": "Inflation runs the same math against you." },
+    { "text": "At two percent a year, prices double in about thirty-five years." },
+    { "text": "And fees? One percent a year quietly eats a huge slice of your growth." },
+    { "text": "So the number that matters isn't your salary. It's your rate." },
+    { "text": "Comment RULE, and I'll send you the calculator." },
+    { "text": "The math doesn't care how you feel about it." }
+  ]
+}

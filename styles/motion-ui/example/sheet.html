@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Motion UI - style sheet</title>
+<style>
+  @font-face { font-family: 'Inter'; font-weight: 900; src: url('fonts/Inter-Black.otf') format('opentype'); }
+  @font-face { font-family: 'Inter'; font-weight: 800; src: url('fonts/Inter-ExtraBold.otf') format('opentype'); }
+  :root { --accent:#B8FF00; --accent-rgb:184,255,0; --accent-dim:#7FB300; --accent-deep:#203000; --accent-glow:rgba(184,255,0,.34); --accent-faint:rgba(184,255,0,.12); }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; background:#050606; width:2160px; height:3120px; overflow:hidden; font-family:Inter,sans-serif; }
+  #sheet { position:relative; width:2160px; height:3120px; background:#08090A; overflow:hidden; }
+  #sheet-bg { position:absolute; inset:0; background-image:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.030) 0 1px, transparent 1px 48px),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.030) 0 1px, transparent 1px 48px); }
+  #sheet-spot { position:absolute; inset:0; background:radial-gradient(90% 48% at 50% -4%, rgba(var(--accent-rgb),.16), rgba(var(--accent-rgb),.04) 45%, transparent 70%); }
+  #sheet-vig { position:absolute; inset:0; background:radial-gradient(120% 90% at 50% 42%, transparent 42%, rgba(0,0,0,.45) 82%, rgba(0,0,0,.8)); }
+
+  header { position:relative; z-index:2; padding:78px 92px 20px; display:flex; align-items:flex-start; justify-content:space-between; }
+  .brand { display:flex; flex-direction:column; gap:16px; }
+  .brand .k { font-size:26px; font-weight:800; letter-spacing:.22em; text-transform:uppercase; color:rgba(255,255,255,.45); display:flex; align-items:center; gap:14px; }
+  .brand .k i { width:10px; height:10px; border-radius:50%; background:var(--accent); box-shadow:0 0 16px var(--accent); }
+  h1 { margin:0; font-size:152px; line-height:.88; letter-spacing:-.055em; font-weight:900; color:#fff; }
+  h1 em { font-style:normal; color:var(--accent); text-shadow:0 0 44px var(--accent-glow); }
+  h2 { margin:20px 0 0; max-width:980px; font-size:34px; line-height:1.22; letter-spacing:-.02em; font-weight:700; color:rgba(255,255,255,.54); }
+  .palette { display:flex; flex-direction:column; gap:14px; align-items:flex-end; }
+  .palette .t { font-size:22px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:rgba(255,255,255,.38); }
+  .swatches { display:flex; gap:12px; }
+  .sw { width:86px; height:86px; border-radius:22px; position:relative; border:1px solid rgba(255,255,255,.12); box-shadow:0 12px 30px rgba(0,0,0,.4); }
+  .sw span { position:absolute; left:0; right:0; bottom:-30px; text-align:center; font-size:16px; font-weight:800; letter-spacing:.06em; color:rgba(255,255,255,.38); }
+  .cap-demo { margin-top:20px; font-size:58px; font-weight:900; letter-spacing:-.04em; color:rgba(255,255,255,.30); }
+  .cap-demo b { color:#fff; } .cap-demo em { font-style:normal; color:var(--accent); text-shadow:0 0 24px var(--accent-glow); }
+  .cap-note { font-size:20px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:rgba(255,255,255,.28); margin-top:10px; }
+
+  .grid { position:relative; z-index:2; display:grid; grid-template-columns:repeat(3, 640px); gap:26px 30px; padding:34px 92px 0; }
+  .cell { position:relative; width:640px; height:900px; border-radius:28px; border:1px solid rgba(255,255,255,.09); background:linear-gradient(180deg,rgba(22,25,23,.72),rgba(10,12,11,.9)); overflow:hidden; box-shadow:0 30px 70px rgba(0,0,0,.5); }
+  .cell .lab { position:absolute; left:24px; top:20px; z-index:5; display:flex; flex-direction:column; gap:3px; }
+  .cell .lab b { font-size:24px; font-weight:900; letter-spacing:-.01em; color:#fff; }
+  .cell .lab span { font-size:15px; font-weight:700; letter-spacing:.06em; color:rgba(255,255,255,.36); }
+  .cell .no { position:absolute; right:22px; top:18px; z-index:5; font-size:14px; font-weight:900; letter-spacing:.16em; color:rgba(255,255,255,.22); }
+  .pv { position:absolute; left:50%; top:84px; width:454px; height:807px; transform:translateX(-50%); border-radius:18px; overflow:hidden; border:1px solid rgba(255,255,255,.06); background:#08090A; }
+  .pv-stage { position:absolute; left:0; top:0; width:1080px; height:1920px; transform:scale(.4204); transform-origin:top left; overflow:hidden; background:#08090A; }
+  .pv-bg { position:absolute; inset:0; background-color:#08090A; background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 1px,transparent 1px 48px),repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 48px); }
+  .pv-spot { position:absolute; inset:0; background:radial-gradient(110% 64% at 50% -6%,rgba(var(--accent-rgb),.15),transparent 66%); }
+  .pv-vig { position:absolute; inset:0; background:radial-gradient(120% 85% at 50% 42%,transparent 40%,rgba(0,0,0,.42) 82%,rgba(0,0,0,.7)); }
+  .pv-scan { position:absolute; inset:0; opacity:.14; background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px); mix-blend-mode:overlay; }
+  .pv-scene { position:absolute; inset:0; }
+  footer { position:absolute; left:92px; right:92px; bottom:26px; display:flex; justify-content:space-between; align-items:center; font-size:18px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:rgba(255,255,255,.26); z-index:2; }
+</style>
+</head>
+<body>
+<div id="sheet">
+  <div id="sheet-bg"></div><div id="sheet-spot"></div><div id="sheet-vig"></div>
+  <header>
+    <div class="brand">
+      <div class="k"><i></i>FACELESS SHORTS · STYLE 09</div>
+      <h1>MOTION <em>UI</em></h1>
+      <h2>Dark-mode kinetic typography and product-UI motion graphics. Matte charcoal, architectural grid, one neon accent, glass cards and numbers that move.</h2>
+      <div class="cap-demo">Want to <b>double</b> your <em>money?</em></div>
+      <div class="cap-note">Karaoke captions · dim past · bright accent on the spoken word</div>
+    </div>
+    <div class="palette">
+      <div class="t">Accent presets</div>
+      <div class="swatches">
+        <div class="sw" style="background:#B8FF00"><span>LIME</span></div>
+        <div class="sw" style="background:#FF5500"><span>ORANGE</span></div>
+        <div class="sw" style="background:#EF4444"><span>RED</span></div>
+        <div class="sw" style="background:#38BDF8"><span>BLUE</span></div>
+      </div>
+    </div>
+  </header>
+  <div class="grid" id="grid"></div>
+  <footer><span>1080 × 1920 · 30/60 fps · DOM + CSS + SVG + Canvas</span><span>@yourhandle</span></footer>
+</div>
+<script type="module">
+import { ACCENTS, applyAccent, clamp, seg, spring } from './src/core/lib.js';
+import * as K from './src/components.js';
+
+applyAccent(ACCENTS.lime);
+const grid = document.getElementById('grid');
+
+function stage() {
+  const pv = document.createElement('div'); pv.className = 'pv';
+  pv.innerHTML = '<div class="pv-stage"><div class="pv-bg"></div><div class="pv-spot"></div><div class="pv-vig"></div><div class="pv-scan"></div><div class="pv-scene"></div></div>';
+  return { pv, scene: pv.querySelector('.pv-scene') };
+}
+function put(scene, el, x = 540, y = 960, scale = 1, rot = 0) {
+  const w = document.createElement('div');
+  w.style.cssText = `position:absolute;left:0;top:0;transform:translate(${x}px,${y}px) translate(-50%,-50%) rotate(${rot}deg) scale(${scale});`;
+  w.appendChild(el); scene.appendChild(w); return el;
+}
+function cell(title, note, no, build) {
+  const c = document.createElement('div'); c.className = 'cell';
+  const lab = document.createElement('div'); lab.className = 'lab'; lab.innerHTML = `<b>${title}</b><span>${note}</span>`;
+  const n = document.createElement('div'); n.className = 'no'; n.textContent = no;
+  const { pv, scene } = stage();
+  build(scene);
+  c.append(lab, n, pv); grid.appendChild(c);
+}
+
+cell('AnimatedCounter', 'odometer · ease-out', '01', (S) => {
+  put(S, K.AnimatedCounter(2.6, 0.4, 2.2, 0, 72, 'int', { size: 300, label: 'THE RULE', sub: 'divide by your return' }), 540, 880);
+  put(S, K.Pill('72 / 8', { solid: true, size: 34 }), 540, 1240);
+});
+
+cell('NewsHighlightCard', 'paper clipping · marker · hand circle', '02', (S) => {
+  put(S, K.NewsHighlightCard(2.3, 'INFLATION IS EATING YOUR CASH', 'THE RULE OF 72 - 2% A YEAR', 'EATING', '2%', { start: 0.08, rotate: -2.4, circleColor: '#EF4444' }), 540, 930);
+});
+
+cell('NeonLineChart', 'glowing SVG · split colour · tip pulse', '03', (S) => {
+  put(S, K.NeonLineChart(2.4, [100, 90.6, 82, 74.3, 67.3, 60.9, 55.2, 50, 45.3], 7, { start: 0.1, end: 2.0, title: 'WHAT $100 BUYS', kicker: '2% INFLATION', trend: 'down', splitLabel: '35 YEARS' }), 540, 930);
+});
+
+cell('BarCompare', 'spring bars · delta badge', '04', (S) => {
+  put(S, K.BarCompare(2.2, [
+    { label: '8%', value: 9, display: '9 YEARS', sub: 'your return', accent: false },
+    { label: '12%', value: 6, display: '6 YEARS', sub: 'your return', accent: true, deltaText: '-33%' },
+  ], { start: 0.1, title: 'TIME TO DOUBLE', kicker: 'SAME MONEY. LESS TIME.' }), 540, 930);
+});
+
+cell('DataGrid3D', '3D waves · you pin', '05', (S) => {
+  put(S, K.DataGrid3D(2.7, 40, 40, [{ pct: 18, at: 0.1 }, { pct: 62, at: 0.5 }, { pct: 100, at: 1.5 }], { title: 'THE RATE, NOT THE SALARY', kicker: 'COMPOUNDING', canvasSize: 470 }), 540, 900);
+});
+
+cell('FlipClock', 'split-flap · one clean reveal', '06', (S) => {
+  put(S, K.FlipClock(2.2, '08', { start: 0.2, step: 1, period: 1.0, once: true, size: 180, label: 'YEARS TO DOUBLE', sub: 'AT 8%' }), 540, 900);
+});
+
+cell('AudioWaveformCut', 'waveform · pause-cut scissors', '07', (S) => {
+  put(S, K.AudioWaveformCut(2.2, { start: 0.1, dur: 2.0, cutAt: 1.35, title: 'YOUR GROWTH', kicker: 'FEES', label: '1% A YEAR', sub: 'CUTS BOTH WAYS' }), 540, 840);
+  put(S, K.Pill('-1% / YEAR', { solid: true, size: 28 }), 540, 1130);
+});
+
+cell('CommentCTA', 'types the keyword · send lights', '08', (S) => {
+  put(S, K.CommentCTA(2.6, 'RULE', "and I'll send you the calculator.", { start: 0.06, label: 'COMMENT', h: 410 }), 540, 920);
+});
+
+cell('StampBadge', 'rubber stamp · 4-frame shake', '09', (S) => {
+  put(S, K.KineticHeadline(2.0, "THE MATH DOESN'T CARE", { start: 0.05, size: 86, highlight: ['MATH'], kicker: 'RULE OF 72', maxW: 900, rule: false }), 540, 520);
+  put(S, K.StampBadge(1.6, 'MATH', 'var(--accent)', { at: 0.25, size: 112, sub: 'IT ONLY COMPOUNDS', rotate: -4 }), 540, 960);
+});
+
+window.READY = true;
+</script>
+</body>
+</html>

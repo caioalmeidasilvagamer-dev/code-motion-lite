@@ -1,0 +1,205 @@
+{
+ "duration": 38.071,
+ "cues": [
+  {
+   "t": 0.02,
+   "type": "ui_whoosh",
+   "gain": 0.75
+  },
+  {
+   "t": 0.12,
+   "type": "ui_pop",
+   "gain": 0.65
+  },
+  {
+   "t": 1.62,
+   "type": "ui_pop",
+   "gain": 0.55
+  },
+  {
+   "t": 1.71,
+   "type": "ui_tick",
+   "gain": 0.45
+  },
+  {
+   "t": 3.564,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 3.624,
+   "type": "ui_tick",
+   "gain": 0.5
+  },
+  {
+   "t": 4.054,
+   "type": "ui_tick",
+   "gain": 0.4
+  },
+  {
+   "t": 4.454,
+   "type": "ui_thud",
+   "gain": 0.55
+  },
+  {
+   "t": 6.804,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 7.904,
+   "type": "ui_tick",
+   "gain": 0.55
+  },
+  {
+   "t": 8.304,
+   "type": "ui_thud",
+   "gain": 0.5
+  },
+  {
+   "t": 10.008,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 10.208,
+   "type": "ui_pop",
+   "gain": 0.55
+  },
+  {
+   "t": 10.438,
+   "type": "ui_pop",
+   "gain": 0.55
+  },
+  {
+   "t": 11.54,
+   "type": "ui_thud",
+   "gain": 0.55
+  },
+  {
+   "t": 12.827,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 13.007,
+   "type": "ui_thud",
+   "gain": 0.8
+  },
+  {
+   "t": 14.287,
+   "type": "ui_pop",
+   "gain": 0.6
+  },
+  {
+   "t": 16.172,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 16.482,
+   "type": "ui_marker",
+   "gain": 0.55
+  },
+  {
+   "t": 16.932,
+   "type": "ui_pop",
+   "gain": 0.5
+  },
+  {
+   "t": 18.952,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 19.412,
+   "type": "ui_tick",
+   "gain": 0.4
+  },
+  {
+   "t": 20.112,
+   "type": "ui_tick",
+   "gain": 0.4
+  },
+  {
+   "t": 21.15,
+   "type": "ui_thud",
+   "gain": 0.55
+  },
+  {
+   "t": 22.878,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 23.24,
+   "type": "ui_marker",
+   "gain": 0.6
+  },
+  {
+   "t": 23.36,
+   "type": "ui_thud",
+   "gain": 0.55
+  },
+  {
+   "t": 28.292,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 28.402,
+   "type": "ui_tick",
+   "gain": 0.45
+  },
+  {
+   "t": 29.152,
+   "type": "ui_pop",
+   "gain": 0.5
+  },
+  {
+   "t": 30.102,
+   "type": "ui_thud",
+   "gain": 0.6
+  },
+  {
+   "t": 31.782,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 32.042,
+   "type": "ui_pop",
+   "gain": 0.5
+  },
+  {
+   "t": 32.392,
+   "type": "ui_tick",
+   "gain": 0.35
+  },
+  {
+   "t": 32.542,
+   "type": "ui_tick",
+   "gain": 0.35
+  },
+  {
+   "t": 32.692,
+   "type": "ui_tick",
+   "gain": 0.35
+  },
+  {
+   "t": 33.092,
+   "type": "ui_pop",
+   "gain": 0.5
+  },
+  {
+   "t": 34.707,
+   "type": "ui_whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 34.787,
+   "type": "ui_pop",
+   "gain": 0.5
+  }
+ ]
+}
