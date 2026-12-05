@@ -71,7 +71,7 @@ Or simply prompt **Claude Code / Codex / Cursor**:
 
 ## Lite (Free) vs. Full Studio ($19 Launch Price)
 
-Need photorealistic 3D cutaways, bright low-poly toy explainers, 16:9 PS2/GTA cutscenes, CC0 foley/PBR auto-fetchers, and full commercial client rights? Watch 11 live local renders at **[codemotion-site-indol.vercel.app](https://codemotion-site-indol.vercel.app)** or grab the complete **Full Studio**:
+Need photorealistic 3D cutaways, bright low-poly toy explainers, 16:9 PS2/GTA cutscenes, CC0 foley/PBR auto-fetchers, and full commercial client rights? Watch 11 live local renders at **[codemotion-3d.vercel.app](https://codemotion-3d.vercel.app/?utm_source=github&utm_medium=readme)** or grab the complete **Full Studio**:
 
 | Feature | **Lite (Free — This Repo)** | **Full Studio ($19 Launch · ~~$49~~)** |
 |---|:---:|:---:|
@@ -85,7 +85,7 @@ Need photorealistic 3D cutaways, bright low-poly toy explainers, 16:9 PS2/GTA cu
 | **License** | MIT | Full Commercial & Client License |
 
 ### Watch Live Renders & Get Full Studio ($19 Launch Price):
-👉 **[Live Showcase & Full Studio ($19 — reg. $49)](https://codemotion-site-indol.vercel.app)**
+👉 **[Live Showcase & Full Studio ($19 — reg. $49)](https://codemotion-3d.vercel.app/?utm_source=github&utm_medium=readme)**
 
 ---
 
@@ -103,4 +103,4 @@ See [QUICKSTART.md](./QUICKSTART.md) and [TROUBLESHOOTING.md](./TROUBLESHOOTING.
 ## License
 
 CodeMotion Engine Lite is open-sourced under the [MIT License](./LICENSE).  
-Commercial multi-style studio pack (`zack-mech3d`, `desmontando-3d`, `lowpoly-story`, and showcase/sales-reel presets) is available under a commercial license at **[codemotion-site-indol.vercel.app](https://codemotion-site-indol.vercel.app)**.
+Commercial multi-style studio pack (`zack-mech3d`, `desmontando-3d`, `lowpoly-story`, and showcase/sales-reel presets) is available under a commercial license at **[codemotion-3d.vercel.app](https://codemotion-3d.vercel.app/?utm_source=github&utm_medium=readme)**.
