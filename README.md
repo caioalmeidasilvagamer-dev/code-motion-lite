@@ -1,11 +1,11 @@
 # CodeMotion Engine — Lite (Open-Core Skill for Codex, OpenCode, Cursor, Claude Code & CLI)
 
-**Render studio-grade motion graphics 100% in code on a normal laptop.**  
-Zero After Effects. Zero `npm install`. Zero AI video credits. **No Claude Code subscription required.**
+**Prompt your coding agent and render 3D & motion videos locally on a normal laptop.**  
+Drop one `SKILL.md` into Codex, Cursor, Claude Code, or OpenCode and export crisp MP4s with Node 22+, Chrome, and FFmpeg — $0 per video forever.
 
-> Built on the open `SKILL.md` standard (`agentskills.io`) + standalone Node CLI — works with **Codex**, **OpenCode**, **Antigravity**, **OpenBot**, **Cursor**, **Claude Code**, or plain terminal commands.
+> Built on the open `SKILL.md` standard (`agentskills.io`) + standalone Node CLI. Works with **Codex**, **OpenCode**, **Antigravity**, **OpenBot**, **Cursor**, **Claude Code**, or plain terminal commands.
 >
-> Built by **Caio Almeida** ([`@caiodevtec`](https://www.instagram.com/caiodevtec/) · [`caioalmeidasilvagamer-dev`](https://github.com/caioalmeidasilvagamer-dev)).
+> Built by **Caio Almeida** ([GitHub](https://github.com/caioalmeidasilvagamer-dev) · [Live 3D Demos & Full Studio](https://codemotion-3d.vercel.app/?utm_source=github&utm_medium=readme)).
 
 ---
 
@@ -69,11 +69,11 @@ Or simply prompt **Claude Code / Codex / Cursor**:
 
 ---
 
-## Lite (Free) vs. Full Studio ($19 Launch Price)
+## Lite (Free) vs. Full Studio ($19 One-Time)
 
-Need photorealistic 3D cutaways, bright low-poly toy explainers, 16:9 PS2/GTA cutscenes, CC0 foley/PBR auto-fetchers, and full commercial client rights? Watch 11 live local renders at **[codemotion-3d.vercel.app](https://codemotion-3d.vercel.app/?utm_source=github&utm_medium=readme)** or grab the complete **Full Studio**:
+Need photorealistic 3D cutaways, continuous low-poly explainers, multi-voice 3D shorts, 16:9 cutscenes, CC0 foley/PBR auto-fetchers, and commercial client rights? Watch live local renders at **[codemotion-3d.vercel.app](https://codemotion-3d.vercel.app/?utm_source=github&utm_medium=readme)** or grab the complete **Full Studio** ($19 once — less than one month of cloud AI video credits):
 
-| Feature | **Lite (Free — This Repo)** | **Full Studio ($19 Launch · ~~$49~~)** |
+| Feature | **Lite (Free — This Repo)** | **Full Studio ($19 One-Time)** |
 |---|:---:|:---:|
 | **`motion-ui`** (WebGL2 Editorial Cinema 3D + 12-subframe blur + `--alpha`) | Included | Included |
 | **`zack-mech3d`** (Photorealistic 3D Mechanical & Science Cutaways + 8K Earth/HDRI PBR example) | — | Included |
@@ -84,8 +84,8 @@ Need photorealistic 3D cutaways, bright low-poly toy explainers, 16:9 PS2/GTA cu
 | **`doctor.mjs` + `new-short.mjs` + `$0` Edge-TTS Voice Pipeline** | Included | Included |
 | **License** | MIT | Full Commercial & Client License |
 
-### Watch Live Renders & Get Full Studio ($19 Launch Price):
-👉 **[Live Showcase & Full Studio ($19 — reg. $49)](https://codemotion-3d.vercel.app/?utm_source=github&utm_medium=readme)**
+### Watch Live Renders & Get Full Studio ($19 One-Time):
+👉 **[Live 3D Demos & Full Studio ($19 via Payhip)](https://codemotion-3d.vercel.app/?utm_source=github&utm_medium=readme)**
 
 ---
 
