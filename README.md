@@ -46,7 +46,13 @@ Cloud video models burn credits, distort typography, and break layout consistenc
 
 ## Quick Start
 
-### 1. Clone & Auto-Install for All Detected Agents
+### Option A: 1-Command Install via `skills.sh`
+
+```bash
+npx skills add caioalmeidasilvagamer-dev/code-motion-lite
+```
+
+### Option B: Clone & Auto-Install for All Detected Agents
 
 **macOS / Linux:**
 ```bash
@@ -64,7 +70,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 The installer copies `code-motion-engine` into every detected skill folder (`~/.config/opencode/skills`, `~/.agents/skills`, `~/.claude/skills`, `~/.cursor/skills`) and verifies Node 22+, Chrome/Edge, FFmpeg, and Python 3.
 
-### 2. Verify with the Live Smoke Test
+### Verify with the Live Smoke Test
 
 ```bash
 node scripts/doctor.mjs --smoke
