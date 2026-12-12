@@ -1,6 +1,6 @@
 ---
 name: code-motion-engine
-description: Build and render studio-grade dark/light-mode kinetic typography and UI motion-graphics vertical videos (1080x1920, 30/60fps) completely in code using Node 22+, headless Chrome CDP, and FFmpeg — zero After Effects, zero npm install, zero paid AI video APIs. Use when creating faceless Reels/Shorts/TikToks, finance/tech/product explainers, animated charts, counters, glass cards, or comment-CTA reels.
+description: 'Use when the user wants a vertical (9:16) motion-graphics video rendered locally in code: kinetic typography, product or SaaS UI reels, animated counters and charts, finance or tech explainers, or comment-CTA Reels, Shorts and TikToks, with no After Effects and no paid AI video API.'
 compatibility: Requires Node.js 22+, Chrome/Chromium/Edge, FFmpeg/FFprobe. Optional Python 3 + edge-tts + numpy for $0 narration and audio mixing.
 metadata:
   edition: lite
@@ -21,6 +21,8 @@ Create finished, frame-accurate vertical motion-graphics videos purely in code (
 > **Progressive Disclosure Rule:** Read `styles/motion-ui/STYLE.md` in full **only** when planning or editing shots. Never load unrelated files upfront.
 
 ## Deterministic Workflow (Token-Lean)
+
+   On Windows use `python` (or `py`) wherever this file says `python3`: `doctor.mjs` prints the command that works on your machine.
 
 1. **Preflight (first run):**
    ```bash

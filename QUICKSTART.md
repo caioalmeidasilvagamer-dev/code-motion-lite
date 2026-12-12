@@ -36,6 +36,7 @@ node scripts/new-short.mjs motion-ui my-first-reel
 cd ~/codemotion-projects/my-first-reel
 
 # 3. (Optional) Generate $0 narration + exact word timings from script.json
+# Windows: use `python` or `py` instead of `python3`
 python3 <SKILL_DIR>/scripts/voice_edge.py .
 
 # 4. Validate shots, timing, and layout in headless Chrome

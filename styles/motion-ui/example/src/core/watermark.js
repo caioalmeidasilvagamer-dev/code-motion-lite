@@ -1,5 +1,5 @@
 // ── Optional brand watermark ───────────────────────────────────────────────────
-// The channel name stamped INTO the picture, the way Zack D. Films brands his scenes:
+// The channel name stamped INTO the picture, the way top 3D explainer channels brand their scenes:
 // one diegetic 3D stamp for scenes/objects, one quiet screen stamp for flat 2D work.
 // Geometry only — a tiny geometric "K" + a play mark, then wide-tracked Inter Black caps,
 // on a transparent canvas: no box, no glow, no shadow plate.
